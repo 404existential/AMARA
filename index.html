@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AMARA — Coffee Sanctuary & Slow Bakes. Hand-roasted single-estate coffees, laminated morning viennoiserie, and serene courtyards in Indiranagar, Bengaluru.">
-  <title>AMARA | Coffee Sanctuary & Slow Bakes — Bengaluru</title>
+  <meta name="description" content="AMARA — Small-batch coffee roastery and sourdough bakery on 12th Main, Indiranagar, Bengaluru.">
+  <title>AMARA | Roastery & Bakery — Indiranagar</title>
 
   <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@
         <span class="logo-mark">A</span>
       </div>
       <div class="preloader-monogram">AMARA<span class="logo-dot">.</span></div>
-      <div class="preloader-sub">Coffee Sanctuary & Slow Bakes</div>
+      <div class="preloader-sub">Roastery &amp; Bakery · Bengaluru</div>
       <div class="preloader-bar">
         <div class="preloader-progress" id="preloaderProgress"></div>
       </div>
@@ -42,7 +42,7 @@
         <span class="logo-mark">A</span>
         <div class="logo-text-group">
           <span class="logo-text">AMARA<span class="logo-dot">.</span></span>
-          <span class="logo-sub">Coffee Sanctuary & Slow Bakes</span>
+          <span class="logo-sub">Indiranagar</span>
         </div>
       </a>
 
@@ -74,7 +74,7 @@
     <div class="drawer-header">
       <div class="drawer-brand">
         <div class="drawer-logo">AMARA<span class="logo-dot">.</span></div>
-        <span class="drawer-sub">Coffee Sanctuary & Slow Bakes</span>
+        <span class="drawer-sub">Roastery &amp; Bakery</span>
       </div>
       <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
     </div>
@@ -94,70 +94,96 @@
     </div>
   </aside>
 
-  <!-- ================= HERO SECTION (INTERACTIVE FLOATING GRAVITY FIELD) ================= -->
+  <!-- ================= HERO SECTION (EDITORIAL SPLIT) ================= -->
   <section id="hero" class="hero-section gravity-hero">
-    <!-- Zero-Gravity Interactive Canvas Physics Layer -->
+    <!-- Subtle Interactive Canvas Physics Layer -->
     <canvas id="gravityFieldCanvas" aria-label="Interactive floating coffee beans and amber beads"></canvas>
 
-    <!-- Warm Ambient Atmospheric Lighting -->
-    <div class="hero-atmosphere" aria-hidden="true">
-      <div class="sunbeam-orb sunbeam-1"></div>
-      <div class="sunbeam-orb sunbeam-2"></div>
-      <div class="sunbeam-orb sunbeam-3"></div>
-    </div>
-
     <div class="hero-content-wrapper">
-      <div class="container hero-container">
-        <div class="hero-brand-pill">
-          <span class="pulsing-brew-dot"></span>
-          <span>AMARA · Coffee Sanctuary & Slow Bakes</span>
+      <div class="container hero-editorial-grid">
+        <div class="hero-copy-col">
+          <p class="hero-eyebrow">12th Main, Indiranagar &mdash; Open daily from 7:30 am</p>
+
+          <h1 class="hero-title">
+            Coffee roasted in small batches, <br>
+            <span class="title-italic">bread baked before dawn.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Single-estate beans from Chikmagalur and Coorg, naturally leavened viennoiserie, and a quiet courtyard made for lingering.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" id="heroMenuBtn" class="btn btn-primary hero-btn">View the Menu</a>
+            <a href="#reserve" id="heroReserveBtn" class="hero-text-link">Reserve a Table <span aria-hidden="true">&rarr;</span></a>
+          </div>
         </div>
 
-        <h1 class="hero-title">
-          A Sanctuary for <br>
-          <span class="title-italic">Unhurried Living</span>
-        </h1>
-
-        <div class="hero-cta-group" style="position: relative; z-index: 100; pointer-events: auto;">
-          <a href="#menu" id="heroMenuBtn" class="btn btn-primary hero-btn" style="position: relative; z-index: 101; pointer-events: auto !important; cursor: pointer;">Explore Menu</a>
-          <a href="#reserve" id="heroReserveBtn" class="btn btn-outline hero-btn" style="position: relative; z-index: 101; pointer-events: auto !important; cursor: pointer;">Reserve a Table</a>
+        <div class="hero-media-col">
+          <figure class="hero-photo-frame">
+            <img src="assets/images/hero-showcase.jpg" alt="Morning light inside AMARA on 12th Main, Indiranagar">
+            <figcaption class="hero-photo-caption">
+              <span>No. 742, HAL 2nd Stage</span>
+              <span>Est. 2022</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= MENU SECTION (CLEAN, MINIMAL & FAST TO SCAN) ================= -->
+  <!-- ================= MENU SECTION (PRINTED EDITORIAL LAYOUT) ================= -->
   <section id="menu" class="section menu-section">
     <div class="container">
-      <div class="section-header text-center reveal-fade">
-        <span class="editorial-label">COFFEE SANCTUARY & SLOW BAKES</span>
-        <h2 class="section-title">The Daily Selections</h2>
+      <div class="menu-editorial-header reveal-fade">
+        <div>
+          <span class="editorial-label">On the Counter</span>
+          <h2 class="section-title">Daily Menu</h2>
+        </div>
+        <p class="menu-header-note">
+          Roasted every Tuesday and Friday. Pastries come out of the deck oven at 7:30 am and again at noon.
+        </p>
       </div>
 
-      <!-- Clean 3-Column Minimal Menu Grid -->
+      <!-- Printed 3-Column Hairline Menu -->
       <div class="minimal-menu-grid reveal-fade delay-1" id="menuGridContainer">
-        <!-- Column 1: Espresso & Brews -->
+        <!-- Column 1: Coffee -->
         <div class="menu-clean-col" data-col-category="coffee">
-          <h3 class="menu-col-title">Coffee</h3>
+          <h3 class="menu-col-title"><span>01</span> Coffee</h3>
           <div class="menu-clean-list">
             <div class="clean-item">
-              <span class="item-name">Flat White</span>
+              <div class="item-info">
+                <span class="item-name">Flat White</span>
+                <span class="item-note">Double ristretto, velvety milk</span>
+              </div>
               <span class="item-price">₹260</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Cardamom Cortado</span>
+              <div class="item-info">
+                <span class="item-name">Cardamom Cortado</span>
+                <span class="item-note">Crushed green cardamom, raw sugar</span>
+              </div>
               <span class="item-price">₹280</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Cappuccino</span>
+              <div class="item-info">
+                <span class="item-name">Cappuccino</span>
+                <span class="item-note">Classic 6 oz pour</span>
+              </div>
               <span class="item-price">₹250</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Balur Estate V60</span>
+              <div class="item-info">
+                <span class="item-name">Balur Estate V60</span>
+                <span class="item-note">Washed arabica · stone fruit, cocoa</span>
+              </div>
               <span class="item-price">₹320</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">24h Cold Drip</span>
+              <div class="item-info">
+                <span class="item-name">24h Cold Drip</span>
+                <span class="item-note">Slow-extracted over ice</span>
+              </div>
               <span class="item-price">₹330</span>
             </div>
           </div>
@@ -165,61 +191,92 @@
 
         <!-- Column 2: Bakery & Hearth -->
         <div class="menu-clean-col" data-col-category="bakes">
-          <h3 class="menu-col-title">Bakes & Food</h3>
+          <h3 class="menu-col-title"><span>02</span> Bakes &amp; Kitchen</h3>
           <div class="menu-clean-list">
             <div class="clean-item">
-              <span class="item-name">Butter Croissant</span>
+              <div class="item-info">
+                <span class="item-name">Butter Croissant</span>
+                <span class="item-note">Cultured butter, 48-hour ferment</span>
+              </div>
               <span class="item-price">₹240</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Almond Frangipane</span>
+              <div class="item-info">
+                <span class="item-name">Almond Frangipane</span>
+                <span class="item-note">Twice-baked, toasted flakes</span>
+              </div>
               <span class="item-price">₹320</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Chocolate Babka</span>
+              <div class="item-info">
+                <span class="item-name">Chocolate Babka</span>
+                <span class="item-note">70% Idukki dark chocolate</span>
+              </div>
               <span class="item-price">₹280</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Truffle Egg Brioche</span>
+              <div class="item-info">
+                <span class="item-name">Truffle Egg Brioche</span>
+                <span class="item-note">Soft scramble, chives, aged cheddar</span>
+              </div>
               <span class="item-price">₹440</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Ricotta & Fig Toast</span>
+              <div class="item-info">
+                <span class="item-name">Ricotta &amp; Fig Toast</span>
+                <span class="item-note">Country sourdough, wild honey</span>
+              </div>
               <span class="item-price">₹390</span>
             </div>
           </div>
         </div>
 
-        <!-- Column 3: Cold & Botanicals -->
+        <!-- Column 3: Cold & Teas -->
         <div class="menu-clean-col" data-col-category="cold">
-          <h3 class="menu-col-title">Cold & Teas</h3>
+          <h3 class="menu-col-title"><span>03</span> Cold &amp; Teas</h3>
           <div class="menu-clean-list">
             <div class="clean-item">
-              <span class="item-name">Espresso Tonic</span>
+              <div class="item-info">
+                <span class="item-name">Espresso Tonic</span>
+                <span class="item-note">Orange peel, house tonic</span>
+              </div>
               <span class="item-price">₹320</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Iced Uji Matcha</span>
+              <div class="item-info">
+                <span class="item-name">Iced Uji Matcha</span>
+                <span class="item-note">Ceremonial grade, whisked to order</span>
+              </div>
               <span class="item-price">₹360</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Cascara Spritz</span>
+              <div class="item-info">
+                <span class="item-name">Cascara Spritz</span>
+                <span class="item-note">Dried coffee cherry, sparkling water</span>
+              </div>
               <span class="item-price">₹290</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Silver Needle White Tea</span>
+              <div class="item-info">
+                <span class="item-name">Silver Needle White Tea</span>
+                <span class="item-note">Darjeeling first flush</span>
+              </div>
               <span class="item-price">₹280</span>
             </div>
             <div class="clean-item">
-              <span class="item-name">Iced Oat Latte</span>
+              <div class="item-info">
+                <span class="item-name">Iced Oat Latte</span>
+                <span class="item-note">Barista oat milk, double espresso</span>
+              </div>
               <span class="item-price">₹310</span>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="menu-minimal-note text-center">
-        <span>Oat and almond milk available. All taxes included.</span>
+      <div class="menu-minimal-note">
+        <span>Oat and almond milk available on request.</span>
+        <span>All prices in INR, inclusive of taxes.</span>
       </div>
     </div>
   </section>
@@ -250,84 +307,103 @@
     </div>
   </section>
 
-  <!-- ================= TABLE RESERVATIONS (WITH SPECIAL WANTS) ================= -->
+  <!-- ================= TABLE RESERVATIONS (SPLIT EDITORIAL DESK) ================= -->
   <section id="reserve" class="section reserve-section">
     <div class="container">
-      <div class="reservation-card-simple reveal-fade">
-        <div class="res-top-header text-center">
-          <span class="editorial-label">TABLE DESK</span>
-          <h2 class="section-title">Book a Table</h2>
-          <span class="res-sub-tag">AMARA · Coffee Sanctuary & Slow Bakes</span>
+      <div class="reserve-editorial-layout reveal-fade">
+        <div class="reserve-info-col">
+          <span class="editorial-label">Reservations</span>
+          <h2 class="section-title">Hold a Table</h2>
+          <p class="reserve-intro">
+            Most mornings are walk-in friendly. Reserve ahead if you are coming with a group, celebrating something quiet, or want a corner in the courtyard.
+          </p>
+
+          <dl class="reserve-details-list">
+            <div class="reserve-detail-row">
+              <dt>Hours</dt>
+              <dd>Mon &ndash; Fri, 7:30 am &ndash; 10:30 pm<br>Sat &ndash; Sun, 7:00 am &ndash; 11:00 pm</dd>
+            </div>
+            <div class="reserve-detail-row">
+              <dt>Location</dt>
+              <dd>742, 12th Main Road, HAL 2nd Stage<br>Indiranagar, Bengaluru 560038</dd>
+            </div>
+            <div class="reserve-detail-row">
+              <dt>Phone</dt>
+              <dd>+91 80 4123 8899</dd>
+            </div>
+          </dl>
         </div>
 
-        <form id="simpleReserveForm" class="simple-reserve-form">
-          <!-- Guests Row -->
-          <div class="res-group">
-            <label class="res-label">Party Size</label>
-            <div class="guest-selector-pills">
-              <label class="g-pill">
-                <input type="radio" name="resGuests" value="1">
-                <span>1</span>
-              </label>
-              <label class="g-pill">
-                <input type="radio" name="resGuests" value="2" checked>
-                <span>2</span>
-              </label>
-              <label class="g-pill">
-                <input type="radio" name="resGuests" value="3">
-                <span>3</span>
-              </label>
-              <label class="g-pill">
-                <input type="radio" name="resGuests" value="4">
-                <span>4</span>
-              </label>
-              <label class="g-pill">
-                <input type="radio" name="resGuests" value="6+">
-                <span>6+</span>
-              </label>
-            </div>
-          </div>
-
-          <!-- Date & Time Row -->
-          <div class="res-row-2">
+        <div class="reservation-card-simple">
+          <form id="simpleReserveForm" class="simple-reserve-form">
+            <!-- Guests Row -->
             <div class="res-group">
-              <label class="res-label" for="resDate">Selected Date</label>
-              <input type="date" id="resDate" required class="res-input">
+              <label class="res-label">Party Size</label>
+              <div class="guest-selector-pills">
+                <label class="g-pill">
+                  <input type="radio" name="resGuests" value="1">
+                  <span>1</span>
+                </label>
+                <label class="g-pill">
+                  <input type="radio" name="resGuests" value="2" checked>
+                  <span>2</span>
+                </label>
+                <label class="g-pill">
+                  <input type="radio" name="resGuests" value="3">
+                  <span>3</span>
+                </label>
+                <label class="g-pill">
+                  <input type="radio" name="resGuests" value="4">
+                  <span>4</span>
+                </label>
+                <label class="g-pill">
+                  <input type="radio" name="resGuests" value="6+">
+                  <span>6+</span>
+                </label>
+              </div>
             </div>
-            <div class="res-group">
-              <label class="res-label" for="resTime">Preferred Time</label>
-              <select id="resTime" required class="res-input">
-                <option value="08:30 AM">08:30 AM</option>
-                <option value="11:00 AM" selected>11:00 AM</option>
-                <option value="01:30 PM">01:30 PM</option>
-                <option value="04:30 PM">04:30 PM</option>
-                <option value="07:00 PM">07:00 PM</option>
-              </select>
-            </div>
-          </div>
 
-          <!-- Name & Phone -->
-          <div class="res-row-2">
-            <div class="res-group">
-              <label class="res-label" for="resName">Your Name</label>
-              <input type="text" id="resName" placeholder="Full name" required class="res-input">
+            <!-- Date & Time Row -->
+            <div class="res-row-2">
+              <div class="res-group">
+                <label class="res-label" for="resDate">Date</label>
+                <input type="date" id="resDate" required class="res-input">
+              </div>
+              <div class="res-group">
+                <label class="res-label" for="resTime">Time</label>
+                <select id="resTime" required class="res-input">
+                  <option value="08:30 AM">08:30 AM</option>
+                  <option value="11:00 AM" selected>11:00 AM</option>
+                  <option value="01:30 PM">01:30 PM</option>
+                  <option value="04:30 PM">04:30 PM</option>
+                  <option value="07:00 PM">07:00 PM</option>
+                </select>
+              </div>
             </div>
-            <div class="res-group">
-              <label class="res-label" for="resPhone">Phone / WhatsApp</label>
-              <input type="tel" id="resPhone" placeholder="+91 ..." required class="res-input">
+
+            <!-- Name & Phone -->
+            <div class="res-row-2">
+              <div class="res-group">
+                <label class="res-label" for="resName">Name</label>
+                <input type="text" id="resName" placeholder="Full name" required class="res-input">
+              </div>
+              <div class="res-group">
+                <label class="res-label" for="resPhone">Phone / WhatsApp</label>
+                <input type="tel" id="resPhone" placeholder="+91 98..." required class="res-input">
+              </div>
             </div>
-          </div>
 
-          <!-- Special Wants / Requests -->
-          <div class="res-group">
-            <label class="res-label" for="resSpecialWants">Special Wants / Requests</label>
-            <input type="text" id="resSpecialWants" placeholder="Window table, quiet spot for reading, anniversary, high chair..." class="res-input">
-          </div>
+            <!-- Special Wants / Requests -->
+            <div class="res-group">
+              <label class="res-label" for="resSpecialWants">Notes (optional)</label>
+              <input type="text" id="resSpecialWants" placeholder="Courtyard seat, quiet corner, high chair, anniversary..." class="res-input">
+            </div>
 
-          <button type="submit" class="btn btn-primary btn-block res-confirm-btn">
-            <span>Confirm Reservation</span>
-          </button>
-        </form>
+            <button type="submit" class="btn btn-primary btn-block res-confirm-btn">
+              <span>Request Table</span>
+            </button>
+          </form>
+        </div>
       </div>
     </div>
   </section>
@@ -336,33 +412,41 @@
   <section id="story" class="section story-section">
     <div class="container">
       <div class="story-human-layout">
-        <div class="story-copy-col reveal-left">
-          <span class="editorial-label">OUR STORY</span>
+        <div class="story-photo-col reveal-left">
+          <figure class="aesthetic-photo-card">
+            <img src="assets/images/coffee-cup.jpg" alt="Single-estate pour-over at AMARA" class="aesthetic-img">
+            <figcaption class="story-photo-caption">Balur Estate, Chikmagalur &mdash; roasted in five-kilo batches.</figcaption>
+          </figure>
+        </div>
+
+        <div class="story-copy-col reveal-right">
+          <span class="editorial-label">Our Story</span>
           <h2 class="story-heading">
-            A quiet room with the doors left open to the morning breeze.
+            Built in 2022 around a small roaster, a deck oven, and a courtyard that catches the morning sun.
           </h2>
 
           <div class="story-paragraphs">
             <p>
-              We started AMARA in 2022 with a simple obsession: fresh roasted coffee, good warm bread, and a space where nobody rushes you.
+              AMARA started because we missed having a neighbourhood coffee bar in Indiranagar that felt calm at 8 am and just as welcoming at 6 pm. No loud playlists, no laptop-rush vibe—just honest coffee and good bread.
             </p>
             <p>
-              Our beans come directly from family-run estates in Chikmagalur and Coorg. We roast in five-kilo batches on Tuesday and Friday mornings, bake our laminated sourdough croissants before sunrise, and grind every shot to order.
-            </p>
-            <p>
-              No loud speakers, no pre-ground beans, and no hurried tables. Pull up a cane chair, order a cortado, and stay as long as you like.
+              We buy green beans directly from two family estates in Chikmagalur and Coorg, roast them in small five-kilo batches every Tuesday and Friday, and bake our sourdough croissants before the shutters go up.
             </p>
           </div>
 
-          <div class="founder-note">
-            <span class="founder-name">The Roasting & Kitchen Team</span>
-            <span class="founder-meta">AMARA · Coffee Sanctuary & Slow Bakes</span>
-          </div>
-        </div>
-
-        <div class="story-photo-col reveal-right">
-          <div class="aesthetic-photo-card">
-            <img src="assets/images/coffee-cup.jpg" alt="AMARA Specialty Coffee" class="aesthetic-img">
+          <div class="story-facts-row">
+            <div class="story-fact">
+              <strong>2022</strong>
+              <span>Opened on 12th Main</span>
+            </div>
+            <div class="story-fact">
+              <strong>5 kg</strong>
+              <span>Batch roast size</span>
+            </div>
+            <div class="story-fact">
+              <strong>48 hr</strong>
+              <span>Croissant ferment</span>
+            </div>
           </div>
         </div>
       </div>
