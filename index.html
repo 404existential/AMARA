@@ -226,11 +226,11 @@
     </div>
   </section>
 
-  <!-- ================= TABLE RESERVATIONS (SIMPLE & DIRECT) ================= -->
+  <!-- ================= TABLE RESERVATIONS ================= -->
   <section id="reserve" class="section reserve-section">
     <div class="container">
-      <div class="reserve-simple-wrap">
-        <div class="reserve-simple-head">
+      <div class="reserve-window">
+        <div class="reserve-window-head">
           <h2 class="section-title">Reserve a table</h2>
           <p class="reserve-intro">Walk-ins are always welcome. Book ahead for weekends or groups.</p>
         </div>
@@ -276,11 +276,14 @@
           </div>
 
           <div class="res-group">
-            <label class="res-label" for="resSpecialWants">Requests (optional)</label>
+            <label class="res-label" for="resSpecialWants">Requests <span class="res-optional">(optional)</span></label>
             <input type="text" id="resSpecialWants" placeholder="Courtyard table, high chair, anniversary..." class="res-input">
           </div>
 
-          <button type="submit" class="btn btn-primary res-confirm-btn">Book table</button>
+          <div class="reserve-window-footer">
+            <span class="reserve-meta-note">Open daily &middot; 7:30 am &ndash; 10:30 pm</span>
+            <button type="submit" class="btn btn-primary res-confirm-btn">Book table</button>
+          </div>
         </form>
       </div>
     </div>
