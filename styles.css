@@ -725,7 +725,7 @@ button, input, select, textarea {
 }
 
 /* ==========================================================
-   RESERVATIONS (SIMPLE & DIRECT)
+   RESERVATIONS (UPGRADED WINDOW)
    ========================================================== */
 .reserve-section {
   background-color: var(--bg-body);
@@ -733,36 +733,56 @@ button, input, select, textarea {
   border-bottom: 1px solid var(--border-light);
 }
 
-.reserve-simple-wrap {
-  max-width: 600px;
+.reserve-window {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid var(--border-medium);
+  border-radius: 4px;
+  padding: 44px 48px;
+  box-shadow: 0 18px 48px rgba(51, 36, 27, 0.06);
 }
 
-.reserve-simple-head {
-  margin-bottom: 32px;
+.reserve-window-head {
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.reserve-window-head .section-title {
+  margin-bottom: 6px;
 }
 
 .reserve-intro {
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   color: var(--text-muted);
-  margin-top: 6px;
 }
 
 .simple-reserve-form {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 22px;
 }
 
 .res-group {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .res-label {
-  font-size: 0.78rem;
-  font-weight: 500;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--text-body);
+}
+
+.res-optional {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text-dim);
 }
 
 .guest-selector-pills {
@@ -783,46 +803,87 @@ button, input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 0;
+  padding: 11px 0;
   border: 1px solid var(--border-medium);
-  border-radius: 2px;
-  font-size: 0.9rem;
+  border-radius: 3px;
+  font-size: 0.92rem;
+  font-weight: 500;
   color: var(--text-body);
-  background: #fff;
+  background: var(--bg-body);
   transition: all var(--transition-fast);
+}
+
+.g-pill:hover span {
+  border-color: var(--accent-coffee);
 }
 
 .g-pill input:checked + span {
   background: var(--accent-coffee);
   border-color: var(--accent-coffee);
   color: #fff;
+  box-shadow: 0 4px 12px rgba(51, 36, 27, 0.18);
 }
 
 .res-row-2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 18px;
 }
 
 .res-input {
   width: 100%;
-  background: #fff;
+  background: var(--bg-body);
   border: 1px solid var(--border-medium);
-  border-radius: 2px;
-  padding: 11px 14px;
-  font-size: 0.92rem;
+  border-radius: 3px;
+  padding: 12px 14px;
+  font-size: 0.94rem;
   color: var(--text-main);
-  transition: border-color var(--transition-fast);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.res-input:hover {
+  border-color: #bfa995;
 }
 
 .res-input:focus {
+  background: #fff;
   border-color: var(--accent-coffee);
+  box-shadow: 0 0 0 3px rgba(51, 36, 27, 0.08);
+}
+
+.reserve-window-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+  margin-top: 4px;
+  border-top: 1px solid var(--border-light);
+}
+
+.reserve-meta-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
 }
 
 .res-confirm-btn {
-  align-self: flex-start;
-  padding: 13px 32px;
-  margin-top: 4px;
+  padding: 13px 34px;
+}
+
+@media (max-width: 600px) {
+  .reserve-window {
+    padding: 28px 22px;
+  }
+
+  .reserve-window-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .res-confirm-btn {
+    width: 100%;
+  }
 }
 
 /* ==========================================================
